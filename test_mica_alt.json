@@ -1,0 +1,39 @@
+{
+  "profiles": {
+    "defaults": {
+      "fontFace": "Cascadia Code"
+    }
+  },
+  "themes": [
+    {
+      "name": "test-mica-none",
+      "window": {
+        "useMica": "none"
+      }
+    },
+    {
+      "name": "test-mica-mica",
+      "window": {
+        "useMica": "mica"
+      }
+    },
+    {
+      "name": "test-mica-micaAlt",
+      "window": {
+        "useMica": "micaAlt"
+      }
+    },
+    {
+      "name": "test-mica-bool-true",
+      "window": {
+        "useMica": true
+      }
+    },
+    {
+      "name": "test-mica-bool-false",
+      "window": {
+        "useMica": false
+      }
+    }
+  ]
+}

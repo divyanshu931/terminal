@@ -48,7 +48,7 @@ public:
     void SetTitlebarBackground(winrt::Windows::UI::Xaml::Media::Brush brush);
     void SetShowTabsFullscreen(const bool newShowTabsFullscreen) override;
 
-    virtual void UseMica(const bool newValue, const double titlebarOpacity) override;
+    virtual void UseMica(const winrt::Microsoft::Terminal::Settings::Model::MicaKind micaKind, const double titlebarOpacity) override;
 
 private:
     std::optional<til::point> _oldIslandPos;
@@ -63,7 +63,7 @@ private:
 
     winrt::Windows::UI::Xaml::ElementTheme _theme;
 
-    bool _useMica{ false };
+    winrt::Microsoft::Terminal::Settings::Model::MicaKind _useMica{ winrt::Microsoft::Terminal::Settings::Model::MicaKind::None };
     double _titlebarOpacity{ 1.0 };
 
     bool _isMaximized;

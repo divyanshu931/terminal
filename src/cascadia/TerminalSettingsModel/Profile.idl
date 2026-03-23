@@ -32,6 +32,14 @@ namespace Microsoft.Terminal.Settings.Model
         All = 0xffffffff
     };
 
+    enum MicaKind
+    {
+        // !! If you update this, you must update the values in TerminalSettingsEditor/Profiles.xaml
+        None = 0,
+        Mica = 1,
+        MicaAlt = 2
+    };
+
     runtimeclass Profile : Windows.Foundation.IStringable, ISettingsModelObject {
         Profile();
         Profile(Guid guid);
